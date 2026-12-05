@@ -49,10 +49,6 @@ Mohammad Daniyal
 ## Project Type
 Excel Data Analytics Project
 
-
-Mohammad Daniyal
-
 ## Project Type
-
 Excel Data Analytics Portfolio Project
 
