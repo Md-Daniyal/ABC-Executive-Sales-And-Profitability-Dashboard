@@ -1,7 +1,5 @@
 # ABC-Executive-Sales-And-Profitability-Dashboard
-Excel Data Analytics Project – Executive Summary and Profitability Dashboard. 
-
-# ABC Executive Summary & Profitability Dashboard
+Excel Data Analytics Project – Executive Summary and Profitability Dashboard.
 
 ## Project Overview
 This project is an interactive Excel dashboard designed to analyze sales performance and profitability across different countries, regions, products, and sales channels.
