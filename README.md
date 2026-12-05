@@ -2,11 +2,10 @@
 # ABC Executive Summary & Profitability Dashboard
 
 ## Project Overview
-An interactive Excel dashboard designed to analyze business sales performance and profitability.
+An interactive Excel dashboard designed to analyze business sales performance and profitability
 
 ## Dashboard Preview
-![Dashboard Preview](screenshots/dashboard-preview.png)
-
+![Dashboard Preview](./screenshots/dashboard-preview.png)
 ## Key Performance Indicators (KPIs)
 - Total Revenue: $645,223
 - Total Gross Profit: $296,384
